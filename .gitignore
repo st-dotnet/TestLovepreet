@@ -1,2 +1,4 @@
 /Integer_Sum/bin
 /Integer_Sum/obj
+config.bat
+node_modules
